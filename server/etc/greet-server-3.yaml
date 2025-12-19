@@ -1,0 +1,13 @@
+Name: greet.rpc
+ListenOn: 127.0.0.1:8082
+# etcd配置
+Etcd:
+  Hosts:
+    - localhost:2379
+  Key: greet.rpc
+# 服务实例ID，用于区分不同的服务实例
+InstanceId: server-3
+# 服务权重，用于负载均衡
+Weight: 2
+# 租约TTL
+LeaseTTL: 10
